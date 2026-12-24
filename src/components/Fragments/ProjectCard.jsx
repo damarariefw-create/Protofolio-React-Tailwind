@@ -1,10 +1,8 @@
-import Icon from '../Elements/Icon';
-
 const ProjectCard = (props) => {
   const { title, description, link, image, icon } = props;
   return (
-    <a href={link}>
-      <div className="w-85 min-h-75 p-4 flex flex-col gap border border-slate-200 dark:border-slate-700 rounded-2xl bg-white dark:bg-slate-700">
+    <a href={link} className='block h-full'>
+      <div className="w-90 min-h-75 p-4 flex flex-col gap border border-slate-200 dark:border-slate-800 rounded-2xl bg-white dark:bg-slate-700">
         <img
           src={image}
           alt={title}

@@ -17,7 +17,7 @@ const Home = () => {
           Fullstack MERN Engineer yang fokus membangun aplikasi web yang rapi,
           cepat, dan mudah digunakan.
         </p>
-        <Button className="mt-5">Lihat Project Saya</Button>
+        <Button className="mt-5 hover:scale-110 transition-all duration-300"><a href="#project">Lihat Project Saya</a></Button>
       </div>
       <div className="flex-1 flex justify-end">
         <div className="w-80 h-80 rounded-full overflow-hidden border-4 border-blue-800/50 hover:scale-110 transition-all duration-300">
