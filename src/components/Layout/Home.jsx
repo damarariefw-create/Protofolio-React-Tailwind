@@ -6,7 +6,7 @@ const Home = () => {
     <section id='home' className="flex justify-between px-80 py-80">
       <div className="flex flex-col gap-1 flex-1">
         <p className='text-2xl font-semibold text-blue-700 dark:text-blue-800'>Selamat Datang, Saya</p>
-        <h1 className='font-extrabold text-stone-800 dark:text-stone-100 text-5xl'>Damar Arief W</h1>
+        <h1 className='font-extrabold text-stone-700 dark:text-stone-100 text-5xl'>Damar Arief W</h1>
         <p className='font-medium text-gray-500'>
           Fullstack MERN Engineer yang fokus membangun aplikasi web yang rapi,
           cepat, dan mudah digunakan.
