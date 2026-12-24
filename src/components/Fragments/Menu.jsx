@@ -3,10 +3,10 @@ const Menu = () => {
     return (
         <div>
             <ul className="flex gap-10 items-center justify-between">
-                <li className={li}>Home</li>
-                <li className={li}>Tech Stack</li>
-                <li className={li}>Project</li>
-                <li className={li}>Contact</li>
+                <li className={li}><a href="#home">Home</a></li>
+                <li className={li}><a href="#techstack">Tech Stack</a></li>
+                <li className={li}><a href="#project">Project</a></li>
+                <li className={li}><a href="#contact">Contact</a></li>
             </ul>
         </div>
     )
